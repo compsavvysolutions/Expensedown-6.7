@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ExpenceDown</string>
+    <string name="voice_app_name">Expence Voice</string>
+    <string name="voice_short">Voice expense</string>
+    <string name="voice_long">Record an expense by voice</string>
+</resources>
